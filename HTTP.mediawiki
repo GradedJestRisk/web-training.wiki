@@ -4,10 +4,11 @@
 == body ==
 
 = Response =
+
 == status code ==
 [https://blog.octo.com/en/design-a-rest-api/ API best practice (FR)]
 
-=== success ==
+=== success ===
 {|
 ! Code !! Description
 |-
@@ -27,4 +28,11 @@
 | 401, 403, 404, 405, 406 || Specific case
 |}
 
+
+==== server ====
+{|
+! Code !! Description
+|-
+| 500 || Generic
+|}
 
