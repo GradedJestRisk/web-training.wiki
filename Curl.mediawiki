@@ -1,4 +1,4 @@
-= General =
+= Overview =
 
 == URL ==
 Get <code> curl <URL> </code>
@@ -14,6 +14,11 @@ curl -o index.html www.perdu.com
 head index.html
 <html><head><title>Vous Etes Perdu ?</title></head><body><h1>Perdu sur l'Internet ?</h1><h2>Pas de panique, on va vous aider</h2></body></html>
 </pre>
+
+= Options=
+List:
+* headers: <code> -H, --header + <HEADER> </code>
+* output to file <code> -o + <OUTPUT_FILE_PATH> </code>
 
 = Sample =
 <pre>
