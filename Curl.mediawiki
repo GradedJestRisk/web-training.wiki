@@ -1,0 +1,21 @@
+= General =
+
+== URL ==
+Get <code> curl <URL> </code>
+<pre>
+curl www.perdu.com
+<html><head><title>Vous Etes Perdu ?</title></head><body><h1>Perdu sur l'Internet ?</h1><h2>Pas de panique, on va vous aider</h2></body></html>
+</pre>
+
+
+Store to file <code> curl <OUTPUT_FILE_PATH> <URL> </code>
+<pre>
+curl -o index.html www.perdu.com
+head index.html
+<html><head><title>Vous Etes Perdu ?</title></head><body><h1>Perdu sur l'Internet ?</h1><h2>Pas de panique, on va vous aider</h2></body></html>
+</pre>
+
+= Sample =
+<pre>
+
+</pre>
