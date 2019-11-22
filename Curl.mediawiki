@@ -21,6 +21,8 @@ List:
 * output to file <code> -o + <OUTPUT_FILE_PATH> </code>
 
 = Sample =
-<pre>
 
-</pre>
+You can get them from Mozilla:
+* dev tools
+* network
+* copy / copy as CURL
