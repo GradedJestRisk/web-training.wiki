@@ -56,15 +56,21 @@ List:
 *** footer
 *** header
 
-
 == list ==
 Types:
 * un-ordered : ul
 * ordered: ol
 * definition: dl ?
-==  links ==
 
-==  tables==
+==  link ==
+Type:
+* external 
+* internal
+
+A for anchor, href for hypertext-reference (other re
+
+
+== table ==
 * images
 
 
