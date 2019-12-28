@@ -14,6 +14,7 @@ List:
 * link: TOC ?
 ** att:rel="stylesheet"
 ** att:href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+** <code> <link href="main.css" rel="stylesheet"> </code>
 * base: base adresse
 
 == body ==
