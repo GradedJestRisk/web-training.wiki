@@ -1,3 +1,4 @@
+[https://blog.octo.com/en/design-a-rest-api/ API best practice (FR)]
 = Request =
 
 == verb ==
@@ -22,7 +23,8 @@ List:
 = Response =
 
 == status code ==
-[https://blog.octo.com/en/design-a-rest-api/ API best practice (FR)]
+
+[https://developer.mozilla.org/en-US/docs/Web/HTTP/Status Reference (MSDN)]
 
 === success ===
 {|
