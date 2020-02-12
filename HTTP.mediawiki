@@ -2,14 +2,18 @@
 = Request =
 
 == verb ==
+[https://stackoverflow.com/questions/5258977/are-http-headers-case-sensitive case-sensitive ]
+
 CRUD list:
-* Create <code> PUT </code>
-* Read <code> GET </code>
-* Update <code> POST </code>
-* Delete <code> DELETE </code>
+* create <code> PUT </code>
+* read <code> GET </code>
+* update <code> POST </code>
+* delete <code> DELETE </code>
 
 
 == header ==
+
+[https://stackoverflow.com/questions/5258977/are-http-headers-case-sensitive case-INsensitive ]
 
 List:
 * browser: <code> User-Agent </code> ie <code>User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:70.0) Gecko/20100101 Firefox/70.0' </code>
@@ -17,6 +21,7 @@ List:
 * language <code> Accept-Language </code> ie <code> Accept-Language: en-US,en;q=0.5' --compressed </code>
 * origin <code> Origin </code> 
 * mode: <code> Connection </code>, ie <code> 'Connection: keep-alive' </code>
+* Location: 
 
 == body ==
 
@@ -53,4 +58,6 @@ List:
 |-
 | 500 || Generic
 |}
+
+=== location ===
 
