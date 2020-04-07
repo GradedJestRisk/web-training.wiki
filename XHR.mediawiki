@@ -1,7 +1,0 @@
-[https://en.wikipedia.org/wiki/XMLHttpRequest WP]
-XML Http Request (XHR) is an API in the form of an object whose methods transfer data between a web browser and a web server. 
-
-Despite the name, XHR can be used with 
-* protocols other than HTTP, eg.
-* data format other than XML, eg JSON.
-
