@@ -1,4 +1,11 @@
 [https://blog.octo.com/en/design-a-rest-api/ API best practice (FR)]
+
+= HTTP Versions =
+List:
+* 1
+* 2
+* [https://kinsta.com/fr/blog/http3/ 3]
+
 = Request =
 
 == verb ==
