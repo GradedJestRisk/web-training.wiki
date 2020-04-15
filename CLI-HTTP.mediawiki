@@ -4,6 +4,21 @@ List:
 * curl;
 * wget.
 
+[http://httpbin.org Dummy API for tests]
+
+= httpie =
+
+[https://httpie.org/ API]
+
+General:
+* send (default GET): <code>http perdu.com </code>
+* send VERB: <code>http GET perdu.com </code>
+* print header only: <code>http -h perdu.com </code>
+* send data 
+** in query params:<code>http --header GET https://www.google.com/search q==test</code> (for search ?q=test)
+** in form: <code>http -f POST httpbin.org/post hello=World</code>
+
+
 = Curl =
 
 == GET ==
