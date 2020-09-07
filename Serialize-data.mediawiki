@@ -1,0 +1,27 @@
+Choices:
+* XML
+* JSON
+* JSON API: [https://jsonapi.org/format spec]
+
+JSON API enable to transfer cyclic structures in a flat manner
+
+Its basic structure is the following
+
+{
+    "type": "A",
+    "id": "1",
+    "attributes": {
+      "A": "B"
+    },
+    "relationships": {
+      "C": {
+        "data": { "type": "D", "id": "2" }
+      }
+    },
+    "links": {
+      "self": "URL"
+    }
+}
+
+[https://jsonapi.org/format Example here]
+Further: [https://blog.octo.com/transformez-votre-api-web-en-une-api-hypermedia/ hypermedia API]
