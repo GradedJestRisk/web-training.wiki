@@ -1,3 +1,6 @@
+= Performance =
+[https://developers.google.com/speed Check loading time]
+
 = XHR =
 [https://en.wikipedia.org/wiki/XMLHttpRequest WP]
 
